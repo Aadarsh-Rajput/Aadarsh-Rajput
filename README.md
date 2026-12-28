@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./banner.svg?v=6" width="100%" alt="Aadarsh Rajput — Software and AI Developer" />
+<img src="./banner.svg?v=7" width="100%" alt="Aadarsh Rajput — Software and AI Developer" />
 
 <br />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=737373&center=true&vCenter=true&width=640&lines=Building+practical+software+with+Python+%26+React;AI%2FML+and+Computer+Vision+enthusiast;Open+to+Software+%2F+AI+Internships+%26+Jobs" alt="Typing intro" />
 
-<img src="./open-to-work.svg?v=6" alt="Open to work — Software / AI internships and jobs" />
+<img src="./open-to-work.svg?v=7" alt="Open to work — Software / AI internships and jobs" />
 
 <br />
 <br />
@@ -74,7 +74,7 @@ Interactive web page that turns a company's financial filings into a simple one-
 
 <div align="center">
 
-<img src="./top-languages.svg?v=6" alt="Top programming languages" />
+<img src="./top-languages.svg?v=7" alt="Top programming languages" />
 
 </div>
 
