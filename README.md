@@ -50,11 +50,11 @@ const aadarsh = {
 AI system that identifies potato leaf diseases from images, so farmers can take action early and protect their crop.
 `Python` `OpenCV` `Deep Learning`
 
-### 🧑‍💼 [Facial Attendance System](https://github.com/Aadarsh-Rajput/Facial-attendance-Recognation-System)
+### 🧑‍💼 [Facial Attendance System](https://github.com/Aadarsh-Rajput/Facial-Attendance-Recognition-System)
 Face-recognition attendance system that marks attendance using a camera, without manual entry.
 `Python` `OpenCV` `Computer Vision`
 
-### ✋ [Hand Gesture Recognition System](https://github.com/Aadarsh-Rajput/Hand-Gesture-Recogniation-System)
+### ✋ [Hand Gesture Recognition System](https://github.com/Aadarsh-Rajput/Hand-Gesture-Recognition-System)
 Recognises hand gestures in real time through the camera using computer vision.
 `Python` `Computer Vision`
 
