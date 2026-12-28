@@ -32,6 +32,7 @@ const aadarsh = {
     tools:     ["Git", "GitHub", "VS Code"],
   },
   experience: ["SkillCraft Technology (Intern)", "Salahkaar Consultants (Intern)"],
+  spokenLanguages: ["English", "Hindi", "Marathi"],
   currently: "Open to Software / AI internships & entry-level jobs — Pune | Remote India",
 };
 ```
@@ -65,6 +66,16 @@ const aadarsh = {
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aadarsh-Rajput&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+</div>
+
+## 🗣️ Languages I Speak
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/English-0e75b6?style=for-the-badge" alt="English" />
+<img src="https://img.shields.io/badge/Hindi-e8830c?style=for-the-badge" alt="Hindi" />
+<img src="https://img.shields.io/badge/Marathi-2ea44f?style=for-the-badge" alt="Marathi" />
 
 </div>
 
