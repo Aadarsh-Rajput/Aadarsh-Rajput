@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="./banner.svg?v=7" width="100%" alt="Aadarsh Rajput — Software and AI Developer" />
+<img src="./banner.svg?v=8" width="100%" alt="Aadarsh Rajput — Software and AI Developer" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=737373&center=true&vCenter=true&width=640&lines=Building+practical+software+with+Python+%26+React;AI%2FML+and+Computer+Vision+enthusiast;Open+to+Software+%2F+AI+Internships+%26+Jobs" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=Building+practical+software+with+Python+%26+React;AI%2FML+and+Computer+Vision+enthusiast;Open+to+Software+%2F+AI+Internships+%26+Jobs" alt="Typing intro" />
 
-<img src="./open-to-work.svg?v=7" alt="Open to work — Software / AI internships and jobs" />
+<img src="./open-to-work.svg?v=8" alt="Open to work — Software / AI internships and jobs" />
 
 <br />
 <br />
 
-<a href="https://www.linkedin.com/in/aadarsh-rajput-00701a368"><img src="https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:rajputaadarsh48@gmail.com"><img src="https://img.shields.io/badge/Email-rajputaadarsh48%40gmail.com-262626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://img.shields.io/badge/Pune%20%C2%B7%20Remote-India-404040?style=for-the-badge" alt="Pune and remote India" />
+<a href="https://www.linkedin.com/in/aadarsh-rajput-00701a368"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:rajputaadarsh48@gmail.com"><img src="https://img.shields.io/badge/Email-rajputaadarsh48%40gmail.com-0e75b6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Pune%20%C2%B7%20Remote-India-e8830c?style=for-the-badge" alt="Pune and remote India" />
 
 </div>
 
@@ -66,7 +66,7 @@ Interactive web page that turns a company's financial filings into a simple one-
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge" alt="Python" /> <img src="https://img.shields.io/badge/Java-262626?style=for-the-badge" alt="Java" /> <img src="https://img.shields.io/badge/JavaScript-404040?style=for-the-badge" alt="JavaScript" /> <img src="https://img.shields.io/badge/HTML-000000?style=for-the-badge" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-262626?style=for-the-badge" alt="CSS" /> <img src="https://img.shields.io/badge/React-404040?style=for-the-badge" alt="React" /> <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge" alt="Node.js" /> <img src="https://img.shields.io/badge/Django-262626?style=for-the-badge" alt="Django" /> <img src="https://img.shields.io/badge/PostgreSQL-404040?style=for-the-badge" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge" alt="MongoDB" /> <img src="https://img.shields.io/badge/Git-262626?style=for-the-badge" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-404040?style=for-the-badge" alt="GitHub" /> <img src="https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge" alt="VS%20Code" />
+<img src="https://skillicons.dev/icons?i=py,java,js,html,css,react,nodejs,django,postgres,mongodb,git,github,vscode&theme=dark&perline=7" alt="Tech stack icons" />
 
 </div>
 
@@ -74,7 +74,7 @@ Interactive web page that turns a company's financial filings into a simple one-
 
 <div align="center">
 
-<img src="./top-languages.svg?v=7" alt="Top programming languages" />
+<img src="./top-languages.svg?v=8" alt="Top programming languages" />
 
 </div>
 
@@ -82,9 +82,9 @@ Interactive web page that turns a company's financial filings into a simple one-
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/English-000000?style=for-the-badge" alt="English" />
-<img src="https://img.shields.io/badge/Hindi-262626?style=for-the-badge" alt="Hindi" />
-<img src="https://img.shields.io/badge/Marathi-404040?style=for-the-badge" alt="Marathi" />
+<img src="https://img.shields.io/badge/English-0e75b6?style=for-the-badge" alt="English" />
+<img src="https://img.shields.io/badge/Hindi-e8830c?style=for-the-badge" alt="Hindi" />
+<img src="https://img.shields.io/badge/Marathi-2ea44f?style=for-the-badge" alt="Marathi" />
 
 </div>
 
