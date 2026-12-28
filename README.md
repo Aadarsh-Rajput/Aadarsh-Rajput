@@ -1,22 +1,75 @@
-# Hi, I'm Aadarsh Rajput 👋
+<div align="center">
 
-Final-year Integrated B.Tech student in Computer Science Engineering (Artificial Intelligence and Analytics) at MIT School of Computing, graduating June 2027.
+<img src="./banner.svg" width="100%" alt="Aadarsh Rajput — Software and AI Developer" />
 
-I build practical software with Python, JavaScript, React, Django and the MERN stack, and I work on AI/ML and computer-vision projects. I have completed remote internships at SkillCraft Technology and Salahkaar Consultants, and I was selected as a Smart India Hackathon participant.
+<br />
 
-**Currently open to:** Software / AI internships in Pune and remote roles across India.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=Building+practical+software+with+Python+%26+React;AI%2FML+and+Computer+Vision+enthusiast;Open+to+Software+%2F+AI+Internships+%26+Jobs" alt="Typing intro" />
 
-### Featured projects
+<img src="./open-to-work.svg" alt="Open to work — Software / AI internships and jobs" />
 
-- **[Potato Disease Detection System](https://github.com/Aadarsh-Rajput/Potato-Disease-Detection-System)** — AI-powered system using Python, OpenCV and deep learning to identify potato leaf diseases from images.
-- **[Facial Attendance System](https://github.com/Aadarsh-Rajput/Facial-attendance-Recognation-System)** — Python computer-vision project for face-based attendance.
-- **[Hand Gesture Recognition System](https://github.com/Aadarsh-Rajput/Hand-Gesture-Recogniation-System)** — Python project that recognises hand gestures using computer vision.
-- **[A Company's Story](https://github.com/Aadarsh-Rajput/-filesure-company-story)** — Interactive web page that turns a company's financial filings into a simple, visual story. [Live page](https://aadarsh-rajput.github.io/-filesure-company-story/)
+<br />
+<br />
 
-### Tech I work with
+<a href="https://www.linkedin.com/in/aadarsh-rajput-00701a368"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:rajputaadarsh48@gmail.com"><img src="https://img.shields.io/badge/Email-rajputaadarsh48%40gmail.com-0e75b6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Pune%20%7C%20Remote-India-e8830c?style=for-the-badge" alt="Pune and remote India" />
 
-Python · Java · JavaScript · SQL · React · Node.js · Django · PostgreSQL · MongoDB · OpenCV · Machine Learning
+</div>
 
-### Connect with me
+## 👨‍💻 Who I Am
 
-- LinkedIn: https://www.linkedin.com/in/aadarsh-rajput-00701a368
+```javascript
+const aadarsh = {
+  title: "Software & AI Developer (Final-Year B.Tech)",
+  education: "CSE — Artificial Intelligence and Analytics, MIT School of Computing (2027)",
+  stack: {
+    languages: ["Python", "Java", "JavaScript", "SQL"],
+    frontend:  ["React", "HTML", "CSS"],
+    backend:   ["Django", "Node.js", "REST API"],
+    database:  ["PostgreSQL", "MongoDB"],
+    ai_ml:     ["Machine Learning", "OpenCV", "Computer Vision", "Pandas"],
+    tools:     ["Git", "GitHub", "VS Code"],
+  },
+  experience: ["SkillCraft Technology (Intern)", "Salahkaar Consultants (Intern)"],
+  currently: "Open to Software / AI internships & entry-level jobs — Pune | Remote India",
+};
+```
+
+## 🌟 Highlights
+
+| 💼 Experience | 🎯 Looking For |
+| :---: | :---: |
+| 2 remote internships completed | Software / AI internships & entry-level jobs |
+| SkillCraft Technology · Salahkaar Consultants | Pune · Remote across India |
+
+## 🚀 Featured Projects
+
+| Project | What it does | Tech |
+| --- | --- | --- |
+| **[Potato Disease Detection System](https://github.com/Aadarsh-Rajput/Potato-Disease-Detection-System)** | Identifies potato leaf diseases from images to help farmers act early | Python · OpenCV · Deep Learning |
+| **[Facial Attendance System](https://github.com/Aadarsh-Rajput/Facial-attendance-Recognation-System)** | Face-based attendance using computer vision | Python · OpenCV |
+| **[Hand Gesture Recognition System](https://github.com/Aadarsh-Rajput/Hand-Gesture-Recogniation-System)** | Recognises hand gestures in real time | Python · Computer Vision |
+| **[A Company's Story](https://github.com/Aadarsh-Rajput/-filesure-company-story)** | Turns a company's financial filings into a simple, visual story — [live page](https://aadarsh-rajput.github.io/-filesure-company-story/) | JavaScript · Data Visualisation |
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,java,js,html,css,react,nodejs,django,postgres,mongodb,git,github,vscode&theme=dark&perline=7" alt="Tech stack icons" />
+
+</div>
+
+## 📊 Top Languages
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aadarsh-Rajput&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+</div>
+
+<div align="center">
+
+### 🤝 Let's connect — I'm open to internships & entry-level jobs!
+
+</div>
