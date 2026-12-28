@@ -11,7 +11,7 @@
 <br />
 <br />
 
-<a href="https://www.linkedin.com/in/aadarsh-rajput-00701a368"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/aadarsh-rajput-pune"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:rajputaadarsh48@gmail.com"><img src="https://img.shields.io/badge/Email-rajputaadarsh48%40gmail.com-0e75b6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Pune%20%C2%B7%20Remote-India-e8830c?style=for-the-badge" alt="Pune and remote India" />
 
