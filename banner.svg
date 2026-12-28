@@ -86,6 +86,7 @@
     <circle class="pulse" cx="300" cy="300" r="3.5" style="animation-delay:1.2s"/>
     <circle class="pulse" cx="900" cy="300" r="3.5" style="animation-delay:1.7s"/>
   </g>
+  <text x="600" y="82" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="8" fill="#e5e5e5">HELLO, I AM</text>
   <text x="600" y="158" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="2" fill="url(#nameGrad)" filter="url(#glow)">Aadarsh Rajput</text>
   <g clip-path="url(#nameClip)">
     <rect class="sweep" x="430" y="70" width="150" height="110" fill="url(#shine)"/>
