@@ -65,7 +65,7 @@ const aadarsh = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aadarsh-Rajput&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="./top-languages.svg" alt="Top programming languages" />
 
 </div>
 

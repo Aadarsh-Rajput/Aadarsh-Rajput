@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="190" viewBox="0 0 640 190" role="img" aria-label="Top programming languages: Python, Java, JavaScript, HTML, CSS">
+  <rect width="640" height="190" rx="12" fill="#0d1b29"/>
+  <rect width="640" height="190" rx="12" fill="none" stroke="#1d3a52"/>
+  <text x="32" y="48" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#7ee7fc">Most Used Languages</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600">
+    <circle cx="44" cy="92" r="8" fill="#3572A5"/>
+    <text x="64" y="99" fill="#e6edf3">Python</text>
+    <circle cx="204" cy="92" r="8" fill="#b07219"/>
+    <text x="224" y="99" fill="#e6edf3">Java</text>
+    <circle cx="334" cy="92" r="8" fill="#f1e05a"/>
+    <text x="354" y="99" fill="#e6edf3">JavaScript</text>
+    <circle cx="44" cy="142" r="8" fill="#e34c26"/>
+    <text x="64" y="149" fill="#e6edf3">HTML</text>
+    <circle cx="204" cy="142" r="8" fill="#563d7c"/>
+    <text x="224" y="149" fill="#e6edf3">CSS</text>
+    <circle cx="334" cy="142" r="8" fill="#e38c00"/>
+    <text x="354" y="149" fill="#e6edf3">SQL</text>
+  </g>
+</svg>
