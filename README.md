@@ -46,6 +46,10 @@ const aadarsh = {
 
 ## 🚀 Featured Projects
 
+### 🎙️ [AI Video Dubbing System](https://github.com/Aadarsh-Rajput/AI-Video-Dubbing-System)
+Dubs videos from any language into English with Whisper translation, a natural neural voice and timing-matched audio. Tested on 30-minute and 2-hour Hindi videos.
+`Python` `Whisper` `edge-tts` `ffmpeg`
+
 ### 🥔 [Potato Disease Detection System](https://github.com/Aadarsh-Rajput/Potato-Disease-Detection-System)
 AI system that identifies potato leaf diseases from images, so farmers can take action early and protect their crop.
 `Python` `OpenCV` `Deep Learning`
