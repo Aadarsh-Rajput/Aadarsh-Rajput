@@ -46,6 +46,13 @@ const aadarsh = {
 
 ## 🚀 Featured Projects
 
+### 🖨️ [InstPrint — Smart Student Printing](https://github.com/Aadarsh-Rajput/instprint-website)
+
+<a href="https://aadarsh-rajput.github.io/instprint-website/"><img src="./instprint-card.svg" width="100%" alt="InstPrint — Smart Student Printing" /></a>
+
+Campus printing without the counter queue: upload an assignment PDF, InstPrint detects colour pages in the browser, calculates the exact price from shop rates, tracks printing status, and the student collects with a pickup OTP. **[Live website →](https://aadarsh-rajput.github.io/instprint-website/)**
+`React` `Vite` `pdf.js` `Firebase-ready` `GitHub Pages`
+
 ### 🎙️ [AI Video Dubbing System](https://github.com/Aadarsh-Rajput/AI-Video-Dubbing-System)
 Dubs videos from any language into English with Whisper translation, a natural neural voice and timing-matched audio. Tested on 30-minute and 2-hour Hindi videos.
 `Python` `Whisper` `edge-tts` `ffmpeg`
