@@ -51,7 +51,7 @@ const aadarsh = {
 <a href="https://aadarsh-rajput.github.io/instprint-website/"><img src="./instprint-card-website.svg" width="100%" alt="InstPrint — Smart Student Printing" /></a>
 
 Campus printing without the counter queue: upload an assignment PDF, InstPrint detects colour pages in the browser, calculates the exact price from shop rates, tracks printing status, and the student collects with a pickup OTP. **[Live website →](https://aadarsh-rajput.github.io/instprint-website/)**
-`React` `Vite` `pdf.js` `Firebase-ready` `GitHub Pages`
+`React` `Vite` `pdf.js` `Firebase` `Email OTP` `GitHub Pages`
 
 ### 🎙️ [AI Video Dubbing System](https://github.com/Aadarsh-Rajput/AI-Video-Dubbing-System)
 Dubs videos from any language into English with Whisper translation, a natural neural voice and timing-matched audio. Tested on 30-minute and 2-hour Hindi videos.
@@ -68,10 +68,6 @@ Face-recognition attendance system that marks attendance using a camera, without
 ### ✋ [Hand Gesture Recognition System](https://github.com/Aadarsh-Rajput/Hand-Gesture-Recognition-System)
 Recognises hand gestures in real time through the camera using computer vision.
 `Python` `Computer Vision`
-
-### 📊 [A Company's Story](https://github.com/Aadarsh-Rajput/-filesure-company-story)
-Interactive web page that turns a company's financial filings into a simple one-minute visual story. **[Live page →](https://aadarsh-rajput.github.io/-filesure-company-story/)**
-`JavaScript` `HTML` `CSS` `Data Visualisation`
 
 ## 🛠️ Tech Stack
 
