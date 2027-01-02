@@ -48,7 +48,7 @@ const aadarsh = {
 
 ### 🖨️ [InstPrint — Smart Student Printing](https://github.com/Aadarsh-Rajput/instprint-website)
 
-<a href="https://aadarsh-rajput.github.io/instprint-website/"><img src="./instprint-card.svg" width="100%" alt="InstPrint — Smart Student Printing" /></a>
+<a href="https://aadarsh-rajput.github.io/instprint-website/"><img src="./instprint-card-website.svg" width="100%" alt="InstPrint — Smart Student Printing" /></a>
 
 Campus printing without the counter queue: upload an assignment PDF, InstPrint detects colour pages in the browser, calculates the exact price from shop rates, tracks printing status, and the student collects with a pickup OTP. **[Live website →](https://aadarsh-rajput.github.io/instprint-website/)**
 `React` `Vite` `pdf.js` `Firebase-ready` `GitHub Pages`

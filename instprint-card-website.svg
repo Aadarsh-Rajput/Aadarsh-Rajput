@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="InstPrint — Campus printing, without the queue. From PDF to paper. Fast.">
+  <defs><pattern id="gridBig" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0v120" fill="none" stroke="#a16207" stroke-opacity="0.22"/></pattern><pattern id="gridSmall" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#a16207" stroke-opacity="0.13"/></pattern></defs><defs><style>.font{font-family:'Segoe UI',Inter,Arial,sans-serif}.paperOut{animation:logoPrint 3.6s ease-in-out infinite}@keyframes logoPrint{0%,18%{transform:translateY(-5px)}42%,82%{transform:translateY(0)}100%{transform:translateY(-5px)}}.statusDot{animation:logoPulse 3.6s ease-in-out infinite}@keyframes logoPulse{0%,100%{opacity:.45}45%,70%{opacity:1}}</style></defs>
+  <rect width="1200" height="420" fill="#fafaf9"/><rect width="1200" height="420" fill="url(#gridSmall)"/><rect width="1200" height="420" fill="url(#gridBig)"/>
+  <rect x="1" y="1" width="1198" height="418" fill="none" stroke="#e7e5e4" stroke-width="2"/>
+
+  <!-- header like website -->
+  <g class="font">
+    <g>
+      <rect x="52" y="34" width="52" height="52" rx="13" fill="#d9a441"/>
+      <g transform="translate(60,42) scale(1.5)" fill="none" stroke="#1c1917" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 9V3h12v6"/>
+        <rect x="3" y="9" width="18" height="8" rx="2"/>
+        <circle class="statusDot" cx="18" cy="12" r="1" fill="#1c1917" stroke="none"/>
+        <g class="paperOut">
+          <path d="M6 14h12v7H6z" fill="#fafaf9"/>
+          <path d="M9 17.5h6M9 20h4" stroke="#a16207" stroke-width="1.4"/>
+        </g>
+      </g>
+    </g>
+    <text x="120" y="66" font-size="30" font-weight="800" fill="#1c1917">InstPrint</text><text x="121" y="90" font-size="17" fill="#78716c">Campus printing</text>
+    <text x="1144" y="68" text-anchor="end" font-size="20" fill="#78716c">Student · Vendor · Shops</text>
+    <line x1="56" y1="106" x2="1144" y2="106" stroke="#e7e5e4" stroke-width="2"/>
+  </g>
+
+  <g class="font">
+    <text x="58" y="162" font-size="20" font-weight="700" letter-spacing="3" fill="#d9a441">CAMPUS PRINTING, WITHOUT THE QUEUE</text>
+    <text x="54" y="238" font-size="72" font-weight="800" fill="#1c1917">From PDF to paper.</text>
+    <text x="54" y="312" font-size="72" font-weight="800" fill="#d9a441">Fast.</text>
+    <text x="58" y="362" font-size="23" fill="#78716c">Upload from your phone, see the exact price,</text>
+    <text x="58" y="392" font-size="23" fill="#78716c">collect with an OTP. No queue, no surprises.</text>
+  </g>
+
+  <!-- login card like website -->
+  <g class="font">
+    <rect x="800" y="140" width="344" height="238" rx="20" fill="#ffffff" stroke="#e7e5e4" stroke-width="2"/>
+    <rect x="828" y="168" width="288" height="52" rx="26" fill="#fafaf9" stroke="#e7e5e4"/>
+    <rect x="834" y="174" width="138" height="40" rx="20" fill="#1c1917"/>
+    <text x="903" y="200" text-anchor="middle" font-size="21" font-weight="700" fill="#fafaf9">Student</text>
+    <text x="1043" y="200" text-anchor="middle" font-size="21" font-weight="600" fill="#78716c">Vendor</text>
+    <rect x="828" y="242" width="288" height="54" rx="12" fill="#fafaf9" stroke="#e7e5e4"/>
+    <text x="850" y="276" font-size="21" fill="#a8a29e">Email address</text>
+    <rect x="828" y="312" width="288" height="48" rx="12" fill="#d9a441"/>
+    <text x="972" y="343" text-anchor="middle" font-size="22" font-weight="800" fill="#1c1917">Send OTP</text>
+  </g>
+</svg>
